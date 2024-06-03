@@ -14,6 +14,7 @@ Issues: There are no issues to report.
 * Vishnu Menon `vvm33`
 * Grace Hermkens `gh438`
 * Brooke Brooks `bib26`
+* Savannah El-Haron `sae65`
 
 
 # May 20, 2024 - May 26, 2024
