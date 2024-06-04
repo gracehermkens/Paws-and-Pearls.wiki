@@ -4,10 +4,29 @@
 
 **Issues:** While trying to create functionality for the emotion expression, I had trouble with the speech bubbles displaying the wrong images.
 
+Title Screen - Insert Background for Title Screen - `In Review`\
+Jun 3, 2024 @ 10:45 pm - Moved to `Done`\
+\[2 minutes\] -- Moved to done column. The background for the title screen appears.
+
+Customization - Draw Different Skin Color Female - `In Review`\
+Jun 3, 2024 @ 10:43 pm - Moved to `Done`\
+\[2 minutes\] -- Moved to done column. The female character has multiple skin colors to choose from.
+
+Customization - Draw Different Skin Color Male - `In Review`\
+Jun 3, 2024 @ 10:42 pm - Moved to `Done`\
+\[2 minutes\] -- Moved to done column. The male character has multiple skin colors to choose from.
+
+Customization - Code Custom Screen - `In Review`\
+Jun 3, 2024 @ 10:39 pm - Moved to `Done`\
+\[2 minutes\] -- Moved to done column. The start screen changes to the character selection/customization screen after clicking to start the game.
+
+Customization - Code Skin Color Option Appearance - `In Review`\
+Jun 3, 2024 @ 10:37 pm - Moved to `Done`\
+\[2 minutes\] -- Moved to done column. Skin colors appear and are functional on character selection screen.
+
 Customers Express Emotion - Positive Speech Bubble Reaction - `In Progress`\
 May 30, 2024 @ 2:05 am - Still `In Progress`\
 \[195 minutes\] -- I worked in the NPC.java file to create the logic of the happy or sad speech bubble appearance. I still encountered similar errors as my last attempt where the heart or sad emotion shows regardless of order accuracy. No commits were made as the changes to logic does not implement the changes needed.
-
 **Signatures:**
 
 - Brooke Brooks `bib26`
