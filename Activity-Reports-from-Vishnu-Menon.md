@@ -1,13 +1,41 @@
-# May 27, 2024 - June 2 2024
-
 Issues: There are no issues to report.
 
-
 ### Customization - Code Female Skin Color Selection
+
 - 2 Hours
 - Made it so selected the file on the character select renders the character of the same type in game, with placeholder assets.
 - Refactored player files to the player directory with the schema `player/[gender]/skin[number]/[Direction][frame].png`
 - Edited `Player.java` `CustomScreen.java` and created `Global.java`
+
+### Study Timer - Draw Numbers for Timer Interface
+
+- 1 min
+- Reviewed Task. Numbers are drawn.
+- June 3rd, 2024 @ 10:53 PM: moved to `In Done`
+
+### Study Timer - Draw Skin Color Squares
+
+- 1 min
+- Reviewed task. Squares are in asset folder.
+- June 3rd, 2024 @ 10:53 PM: moved to `In Done`
+
+### Study Timer - Draw Timer Box
+
+- 1 min
+- Reviewed task. Timer box in asset folder.
+- June 3rd, 2024 @ 10:53 PM: moved to `In Done`
+
+### Study Timer - Draw Timer Interface
+
+- 1 min
+- Reviewed task. Timer interface in asset folder.
+- June 3rd, 2024 @ 10:53 PM: moved to `In Done`
+
+### NPC Functionality - Draw Sprites for Cat NPC
+
+- 1 min
+- Reviewed Task. Works as intended.
+- June 3rd, 2024 @ 10:53 PM: moved to `In Done`
 
 **Signatures:**
 
