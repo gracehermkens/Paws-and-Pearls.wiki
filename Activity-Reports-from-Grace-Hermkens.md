@@ -42,6 +42,14 @@ I drew/recolored the male base character to match the different skin tones. All 
 
 May 30th, 2024, 12:57 moved to `In Review`
 
+##### Player Movement - Draw Animation Sprites - From In Review
+
+10 minutes
+
+I reviewed Savannah's drawings for the player movement animation sprites. They are draw really well, and just super cute in general!! I love the art style, and it fits the game perfectly. Overall, it meets the acceptance criteria
+
+June 4th, 2024, 6:10 moved to `Done`
+
 **Signatures:**
 - Grace Hermkens `gh438`
 - Vishnu Menon `vvm33`
