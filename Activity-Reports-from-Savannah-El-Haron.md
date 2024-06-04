@@ -8,9 +8,81 @@ NPC Functionality - Draw Sprites for Cat NPC - In Progress
 
 1 hour and a half
 
-I finally completed all the animation sprites. I drew the remaining front and back animations. I worked on coding them into the game by taking time to research. After many failed attempts I was not able to correctly code the animation by the time of the game demo. 
+I finally completed all the animation sprites. I drew the remaining front and back animations. I worked on coding them into the game by taking time to research. After many failed attempts I was not able to correctly code the animation by the time of the game demo.
 
 May 30 &@ 11:14AM moved to In Review
+
+NPC Functionality - Draw Another NPC - In review
+
+5 minutes
+
+I reviewed graces task of drawing a new NPC. I checked by looking at her commit into our assets folder of the new NPC file, titled bunnyFront.png. It is correctly drawn and looks like a new customer.
+
+June 3 &@ 11:20PM moved to Done
+
+Customization - Draw Screen for Custom Page - In review
+
+5 minutes
+
+I checked graces commit of the custom screen to our assets folder. The file customScreen.png was correctly drawn to our discussion.
+
+June 3 &@ 11:30PM moved to Done
+
+Title Screen - Replace Old Title with New Title Image - IN review
+
+5 minutes
+
+I checked graces commit by running the game after and seeing that the old title screen was replaced by the new one which was in our assets folder, titleScreenFinal.png.
+
+June 3 &@ 11:35PM moved to Done
+
+Customization - Code Female Skin Color Selection - in review
+
+5 minutes
+
+I checked Vishnus commit to Player.java. I saw that his code worked by playing the game and seeing that I could change the players skin color.
+
+June 3 &@ 11:40PM moved to Done
+
+Study Timer - Reset Button - in review
+
+5 minutes
+
+I checked Vishnus commit to the timerInterface and saw that the code for the reset button was correct. I tested it by playing the game and clicking the reset button.
+
+June 3 &@ 11:45PM moved to Done
+
+Study Timer - Start/Stop Button - In Review
+
+5 Minutes 
+
+I checked Vishnus commit to the timerInterface and saw that the code for the stop button was correct. I tested it by playing the game and clicking the button and seeing the timer stop/start with click.
+
+June 3 &@ 11:50PM moved to Done
+
+Study Timer - Timer in Interface - In Review
+
+5 minutes
+
+I reviewed Vishnus task of making sure a timer is working correctly on the timer interface. I found the code in timerInterface.Java and then played the game to make sure it was working correctly by clicking the timer and making sure it was counting down from 25 minutes.
+
+June 3 &@ 11:55PM moved to Done
+
+Study Timer - Timer in Interface - In Review
+
+3 minutes
+
+I reviewed Vishnus task of making sure a timer can be seen on the timer interface. I found the code in timerInterface.Java and then played the game to make sure it was working correctly and it was.
+
+June 3 &@ 11:58AM moved to Done
+
+Customization - Code Appearance of Decorations - In Review
+
+2 minutes
+
+I reviewed Brookes task of making sure that the decorations appeared on the cafes dining table. I did this by looking at the code for her commit to cafeScreen.java and then playing the game to make sure I could see the decor in the correct spots.
+
+June 3 &@ 12AM moved to Done
 
 **Signatures:**
 - Vishnu Menon `vvm33`
